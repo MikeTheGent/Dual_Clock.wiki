@@ -1,10 +1,9 @@
 # Dual Clock case
 
-This design can be used as-is if you are using exactly the same parts as me, or adapted for different parts
-using any 3D design software that can open an STL file. The case was designed to be resin printed. It can
-probably be FDM printed with little or no modification.
+I resin printed these in Sunlu ABS-Like. The files can be modified to suit different 
+parts using any 3D design application than can import an STL file. They can
+probably be easily adapted for FDM printing.
 
 ![Dual_Clock_case_2](https://github.com/MikeTheGent/Dual_Clock/assets/39413591/adb448e9-882a-4b4f-b90c-0ead6b5fc0d2)
 
-Download the parts for the [Case Sides](https://github.com/MikeTheGent/Dual_Clock/blob/main/resources/Dual_Clock_Case_Sides.stl) and 
-[Case Back](https://github.com/MikeTheGent/Dual_Clock/blob/main/resources/Dual_Clock_Case_Back.stl)
+Download the STLL files from the [Resources directory](https://github.com/MikeTheGent/Dual_Clock/tree/main/resources)
