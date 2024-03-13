@@ -1,6 +1,6 @@
 # Dual Clock case
 
-This design can be used as-is if you are using exactly the same parts as me or adapted for different parts
+This design can be used as-is if you are using exactly the same parts as me, or adapted for different parts
 using any 3D design software that can open an STL file. The case was designed to be resin printed. It can
 probably be FDM printed with little or no modification.
 
