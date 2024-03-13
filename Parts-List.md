@@ -1,6 +1,6 @@
 # Dual Clock Parts List
 
-The clock can be adapted to suit many different hardware options. Here is a list of the parts I used and some suggestions for alternatives.
+The clock can be adapted to suit different hardware options. Here is a list of the parts I used and some suggestions for alternatives.
 
 ## Microcontroller
 
