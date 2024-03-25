@@ -39,5 +39,8 @@ Other solderable breadboards can be substituted.
 
 ## No2 x 13mm self tapping screws
 
-If you're using my case design.
+6 off, to attach the case back & GPS module if you're using my case design.
 
+## M2x10mm screws 
+
+4 off, to attach the circuit board to the case if you're using my case design.
