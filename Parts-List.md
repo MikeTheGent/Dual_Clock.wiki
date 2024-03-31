@@ -27,6 +27,8 @@ Available from Aliexpress & eBay.
 
 ## ClosedCube HDC1080 temperature & humidity sensor
 
+**Update:** The HDC1080 returns a significantly different temperature to other sensors I have and I don't trust its accuracy. I am redesigning the clock to use a BME280.
+
 Available from eBay in UK. Might be difficult to source outside UK and can be easily substituted with other I2C sensors. Just avoid the hopelessly inaccurate DHT11. Edit Sensors.cpp to suit your sensor.
 
 ## Adafruit Perma-Proto Small Mint Tin Size Breadboard PCB
